@@ -358,7 +358,7 @@ function togglePaymentMethodDisplay(type) {
 
 // Copy UPI ID helper function
 function copyUpiId() {
-    const upiId = CONFIG.UPI_ID || '9148699386@ybl';
+    const upiId = CONFIG.UPI_ID || '8951460267@ybl';
     navigator.clipboard.writeText(upiId).then(() => {
         if (window.cart && window.cart.showToast) {
             window.cart.showToast(`Copied UPI ID: ${upiId} to clipboard!`, 'success');
@@ -456,7 +456,7 @@ function renderOrderSummary() {
     // Dynamic QR code with total amount
     const qrImg = document.getElementById('upi-qr-img');
     if (qrImg) {
-        const upiId = CONFIG.UPI_ID || '9148699386@ybl';
+        const upiId = CONFIG.UPI_ID || '8951460267@ybl';
         const upiName = encodeURIComponent(CONFIG.UPI_NAME || 'Fresh Chicken Hassan');
         qrImg.src = `https://api.qrserver.com/v1/create-qr-code/?size=250x250&data=upi://pay?pa=${upiId}%26pn=${upiName}%26am=${grandTotal}%26cu=INR`;
     }
@@ -571,12 +571,12 @@ function handleCheckoutSubmit(e) {
     message += `💳 *Payment Method: ${paymentMethod}*\n`;
 
     if (paymentMethod.includes('UPI') || paymentMethod.includes('Google Pay')) {
-        message += `📲 Store UPI ID: ${CONFIG.UPI_ID || '9148699386-2@ybl'}\n`;
+        message += `📲 Store UPI ID: ${CONFIG.UPI_ID || '8951460267-2@ybl'}\n`;
     }
 
     message += `\nPlease confirm my order and share delivery details!`;
 
-    const waNumber = CONFIG.WHATSAPP_NUMBER || '919148699386';
+    const waNumber = CONFIG.WHATSAPP_NUMBER || '918951460267';
     const encodedMessage = encodeURIComponent(message);
     const waUrl = `https://wa.me/${waNumber}?text=${encodedMessage}`;
 

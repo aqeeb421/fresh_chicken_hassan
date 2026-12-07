@@ -119,7 +119,7 @@ const TRANSLATIONS = {
         'step_3_desc': 'Dispatched from Santepet Circle. Inspect your fresh meat and pay cash or UPI upon delivery!',
         'call_to_order_title': 'Prefer to call and speak with us?',
         'call_to_order_subtitle': 'Call our Hassan Santepet shop directly for instant phone orders (9:00 AM - 9:00 PM)',
-        'call_btn_text': 'Call +91 91486 99386',
+        'call_btn_text': 'Call +91 89514 60267',
 
         // Featured & Coming Soon
         'top_recommended': 'Top Recommended',
@@ -265,7 +265,7 @@ const TRANSLATIONS = {
         'step_3_desc': 'ಸಂತೆಪೇಟೆ ಸರ್ಕಲ್‌ನಿಂದ ರವಾನೆ. ಪರಿಶೀಲಿಸಿ, ನಗದು ಅಥವಾ UPI ಮೂಲಕ ಪಾವತಿಸಿ!',
         'call_to_order_title': 'ಫೋನ್ ಮೂಲಕ ಮಾತನಾಡಿ ಆರ್ಡರ್ ಮಾಡಲು ಬಯಸುವಿರಾ?',
         'call_to_order_subtitle': 'ತ್ವರಿತ ಫೋನ್ ಆರ್ಡರ್‌ಗಳಿಗಾಗಿ ನೇರವಾಗಿ ನಮ್ಮ ಹಾಸನ ಸಂತೆಪೇಟೆ ಶಾಪ್‌ಗೆ ಕರೆ ಮಾಡಿ (9:00 AM - 9:00 PM)',
-        'call_btn_text': 'ಕರೆ ಮಾಡಿ: +91 91486 99386',
+        'call_btn_text': 'ಕರೆ ಮಾಡಿ: +91 89514 60267',
 
         // Featured & Coming Soon
         'top_recommended': 'ಜನಪ್ರಿಯ ಆಯ್ಕೆಗಳು',

@@ -427,7 +427,7 @@ test('Duplicate Prevention: Rapid double-submission within 60s cooldown returns 
     const orderPayload = {
         customer: {
             name: 'Hassan Customer',
-            phone: '9148699386',
+            phone: '8951460267',
             fullAddress: 'Santepet Circle, Hassan - 573201'
         },
         items: [{ id: 'prod-whole-chicken', quantity: 1.5, pricePerKg: 220 }],
@@ -453,7 +453,7 @@ test('Test Order Isolation: Test orders go to testOrders and do not affect live 
 
     // Save a live order of ₹400
     ordersEngine.saveOrder({
-        customer: { name: 'Real Customer', phone: '9148699386', fullAddress: 'Santepet, Hassan' },
+        customer: { name: 'Real Customer', phone: '8951460267', fullAddress: 'Santepet, Hassan' },
         items: [{ id: 'prod-whole-chicken', quantity: 1.0, pricePerKg: 220 }],
         subtotal: 360,
         deliveryCharge: 40,
@@ -501,7 +501,7 @@ test('One-Tap Reorder: Restores past order items and cut preferences into cart',
 
     const pastOrder = {
         id: 'FC-999888',
-        customer: { name: 'Reorder Customer', phone: '9148699386' },
+        customer: { name: 'Reorder Customer', phone: '8951460267' },
         items: [
             { id: 'prod-whole-chicken', quantity: 2.0, cutType: 'Biryani Cut' },
             { id: 'prod-boneless', quantity: 1.5, cutType: null }

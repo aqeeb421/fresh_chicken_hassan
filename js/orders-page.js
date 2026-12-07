@@ -310,7 +310,7 @@
             + '</div></div>'
             + '<div class="grid">'
             + '<div class="box"><div class="box-title">Billed To (Customer)</div><b>' + (order.customer ? order.customer.name : 'Customer') + '</b><br/>Phone: ' + (order.customer ? order.customer.phone : '') + '<br/>Address: ' + (order.customer ? order.customer.fullAddress : '') + (order.customer && order.customer.notes ? '<br/><i>Notes: ' + order.customer.notes + '</i>' : '') + '</div>'
-            + '<div class="box"><div class="box-title">Seller Details</div><b>Fresh Chicken Hassan</b><br/>Santepet Main Road, Hassan, Karnataka 573201<br/>Helpline: +91 9148699386<br/>UPI: 9148699386@ybl</div>'
+            + '<div class="box"><div class="box-title">Seller Details</div><b>Fresh Chicken Hassan</b><br/>Santepet Main Road, Hassan, Karnataka 573201<br/>Helpline: +91 8951460267<br/>UPI: 8951460267@ybl</div>'
             + '</div>'
             + '<table><thead><tr><th>#</th><th>Item Description</th><th style="text-align: center;">Qty</th><th style="text-align: right;">Rate / Kg</th><th style="text-align: right;">Total</th></tr></thead><tbody>'
             + itemsRows
@@ -363,7 +363,7 @@
             + '💳 *Payment Method:* ' + (order.paymentMethod || 'Cash') + '\n'
             + '----------------------------------------\n'
             + '✨ *Thank you for ordering with Fresh Chicken Hassan!* 🍗\n'
-            + '📞 Store Helpline: +91 9148699386';
+            + '📞 Store Helpline: +91 8951460267';
 
         var encodedText = encodeURIComponent(slipWhatsAppText);
         var printWindow = window.open('', '_blank', 'width=450,height=700');
@@ -390,7 +390,7 @@
             + '.btn-wa { background: #25D366; color: white; border: none; padding: 10px 16px; border-radius: 8px; cursor: pointer; margin-top: 8px; width: 100%; font-weight: bold; font-size: 13px; text-decoration: none; display: block; text-align: center; box-sizing: border-box; }'
             + '@media print { .no-print { display: none; } }'
             + '</style></head><body>'
-            + '<div class="text-center"><div class="title">FRESH CHICKEN</div><div style="font-size: 11px;">Santepet, Hassan • Ph: 9148699386</div><div style="font-size: 12px; margin-top: 4px;" class="bold">PACKING SLIP / BILL</div></div>'
+            + '<div class="text-center"><div class="title">FRESH CHICKEN</div><div style="font-size: 11px;">Santepet, Hassan • Ph: 8951460267</div><div style="font-size: 12px; margin-top: 4px;" class="bold">PACKING SLIP / BILL</div></div>'
             + '<div class="border-top"></div>'
             + '<div class="flex" style="font-size: 12px;"><span>Order ID: <b>' + order.id + '</b></span><span>' + (order.dateISO || '') + '</span></div>'
             + '<div style="font-size: 12px; margin-top: 4px;">Customer: <b>' + (order.customer ? order.customer.name : '') + '</b> (' + (order.customer ? order.customer.phone : '') + ')<br/>Address: ' + (order.customer ? order.customer.fullAddress : '') + '</div>'
@@ -440,12 +440,12 @@
             + '*Total Amount: ₹' + order.grandTotal + '*\n'
             + '💳 *Payment Method: ' + (order.paymentMethod || 'Cash / UPI') + '*\n';
         if (order.paymentMethod && order.paymentMethod.indexOf('UPI') !== -1) {
-            message += '📲 Store UPI ID: ' + (CONFIG.UPI_ID || '9148699386@ybl') + '\n\n'
+            message += '📲 Store UPI ID: ' + (CONFIG.UPI_ID || '8951460267@ybl') + '\n\n'
                 + '⚠️ *IMPORTANT: PLEASE SHARE PAYMENT SCREENSHOT (SS) IN THIS CHAT TO CONFIRM YOUR ONLINE PAYMENT ORDER!*\n';
         }
         message += '\nPlease confirm my order!';
 
-        var waNumber = CONFIG.WHATSAPP_NUMBER || '919148699386';
+        var waNumber = CONFIG.WHATSAPP_NUMBER || '918951460267';
         var waUrl = 'https://wa.me/' + waNumber + '?text=' + encodeURIComponent(message);
         window.open(waUrl, '_blank');
     }

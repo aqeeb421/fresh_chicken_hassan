@@ -747,7 +747,7 @@ document.addEventListener('DOMContentLoaded', () => {
         msg += `📍 Delivery Address: ${address}\n\n`;
         msg += `Please confirm my order and share delivery timing!`;
 
-        const waNum = CONFIG.WHATSAPP_NUMBER || '919148699386';
+        const waNum = CONFIG.WHATSAPP_NUMBER || '918951460267';
         const waUrl = `https://wa.me/${waNum}?text=${encodeURIComponent(msg)}`;
 
         // Save order into history

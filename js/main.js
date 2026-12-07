@@ -166,7 +166,7 @@ function initFloatingWhatsApp() {
         `;
         document.body.appendChild(floatingWa);
     }
-    const phone = window.CONFIG?.WHATSAPP_NUMBER || '919148699386';
+    const phone = window.CONFIG?.WHATSAPP_NUMBER || '918951460267';
     floatingWa.href = `https://wa.me/${phone}?text=${encodeURIComponent('Hello ' + (window.CONFIG?.BUSINESS_NAME || 'Fresh Chicken') + ', I would like to order fresh chicken.')}`;
 }
 
