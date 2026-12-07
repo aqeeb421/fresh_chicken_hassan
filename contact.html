@@ -3,8 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact Us - Fresh Chicken</title>
-    <meta name="description" content="Contact Fresh Chicken store, phone number, WhatsApp inquiry, business hours, and store location.">
+    <title>Contact Us - Fresh Chicken Hassan</title>
+    <meta name="description" content="Contact Fresh Chicken Hassan at Santepet Circle for fresh poultry orders, bulk party catering, phone & WhatsApp inquiries.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Contact Fresh Chicken Hassan">
+    <meta property="og:description" content="Reach Fresh Chicken Hassan on WhatsApp, phone (+91 89514 60267), or Instagram (@fresh_chicken_hassan).">
+    <meta property="og:image" content="assets/images/logo.png">
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
@@ -169,8 +173,8 @@
                         </div>
                         <div>
                             <h4 class="font-bold text-gray-900 text-base mb-1">Phone Number</h4>
-                            <p class="text-gray-500 text-sm mb-2" id="contact-phone">+91 98765 43210</p>
-                            <a href="tel:+919876543210" class="text-xs font-bold text-[#E53935] hover:underline">Call Us Directly &rarr;</a>
+                            <p class="text-gray-500 text-sm mb-2" id="contact-phone">+91 89514 60267</p>
+                            <a href="tel:+918951460267" class="text-xs font-bold text-[#E53935] hover:underline">Call Us Directly &rarr;</a>
                         </div>
                     </div>
 
@@ -234,27 +238,27 @@
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
                             <div>
                                 <label class="block text-xs font-bold text-gray-700 uppercase tracking-wider mb-2">Your Name *</label>
-                                <input type="text" required placeholder="John Doe" class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-2xl text-sm focus:outline-none focus:border-[#133B2C] focus:bg-white transition-colors" />
+                                <input id="inquiry-name" type="text" required placeholder="John Doe" class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-2xl text-sm focus:outline-none focus:border-[#133B2C] focus:bg-white transition-colors" />
                             </div>
 
                             <div>
                                 <label class="block text-xs font-bold text-gray-700 uppercase tracking-wider mb-2">Phone Number *</label>
-                                <input type="tel" required placeholder="9876543210" class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-2xl text-sm focus:outline-none focus:border-[#133B2C] focus:bg-white transition-colors" />
+                                <input id="inquiry-phone" type="tel" required placeholder="8951460267" class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-2xl text-sm focus:outline-none focus:border-[#133B2C] focus:bg-white transition-colors" />
                             </div>
 
                             <div class="sm:col-span-2">
                                 <label class="block text-xs font-bold text-gray-700 uppercase tracking-wider mb-2">Subject</label>
-                                <input type="text" placeholder="e.g. Bulk order inquiry / Party catering" class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-2xl text-sm focus:outline-none focus:border-[#133B2C] focus:bg-white transition-colors" />
+                                <input id="inquiry-subject" type="text" placeholder="e.g. Bulk order inquiry / Party catering" class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-2xl text-sm focus:outline-none focus:border-[#133B2C] focus:bg-white transition-colors" />
                             </div>
 
                             <div class="sm:col-span-2">
                                 <label class="block text-xs font-bold text-gray-700 uppercase tracking-wider mb-2">Message *</label>
-                                <textarea required rows="4" placeholder="Write your message or feedback here..." class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-2xl text-sm focus:outline-none focus:border-[#133B2C] focus:bg-white transition-colors"></textarea>
+                                <textarea id="inquiry-message" required rows="4" placeholder="Write your message or feedback here..." class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-2xl text-sm focus:outline-none focus:border-[#133B2C] focus:bg-white transition-colors"></textarea>
                             </div>
                         </div>
 
-                        <button type="submit" class="w-full bg-[#133B2C] hover:bg-[#0b251b] text-white py-4 rounded-2xl font-bold text-base shadow-md hover:shadow-lg transition-all flex items-center justify-center gap-2">
-                            <span>Send Message</span>
+                        <button type="submit" class="w-full bg-[#25D366] hover:bg-[#1ebd59] text-white py-4 rounded-2xl font-bold text-base shadow-md hover:shadow-lg transition-all flex items-center justify-center gap-2">
+                            <span>Send via WhatsApp</span>
                             <span class="material-symbols-outlined">send</span>
                         </button>
                     </form>
@@ -296,25 +300,29 @@
                     <ul class="space-y-3 text-sm text-gray-400">
                         <li class="flex items-start gap-2">
                             <span class="material-symbols-outlined text-emerald-400 text-lg">location_on</span>
-                            <span id="footer-address">123 Fresh Poultry Market, City - 560001</span>
+                            <span id="footer-address">Fresh Poultry Market, santepet circle, Hassan, Pin - 573201</span>
                         </li>
                         <li class="flex items-center gap-2">
                             <span class="material-symbols-outlined text-emerald-400 text-lg">call</span>
-                            <span id="footer-phone">+91 98765 43210</span>
+                            <span id="footer-phone">+91 89514 60267</span>
                         </li>
                         <li class="flex items-center gap-2">
                             <span class="material-symbols-outlined text-emerald-400 text-lg">schedule</span>
-                            <span id="footer-hours">Mon - Sun: 7:00 AM - 9:00 PM</span>
+                            <span id="footer-hours">Mon - Sun: 9:00 AM - 9:00 PM</span>
                         </li>
                     </ul>
                 </div>
 
-                <div>
-                    <h4 class="font-bold text-white text-base mb-4">Instant Order</h4>
-                    <p class="text-gray-400 text-xs mb-4">Click below to start ordering via WhatsApp instantly.</p>
+                <div class="space-y-3">
+                    <h4 class="font-bold text-white text-base mb-2">Connect & Order</h4>
+                    <p class="text-gray-400 text-xs mb-3">Order via WhatsApp or follow daily cuts on Instagram!</p>
                     <a id="footer-wa-btn" href="#" target="_blank" class="w-full bg-[#25D366] hover:bg-[#1ebd59] text-white py-3 px-4 rounded-xl font-bold text-sm flex items-center justify-center gap-2 shadow-md transition-colors">
                         <span class="material-symbols-outlined text-xl">chat</span>
                         <span>WhatsApp Order</span>
+                    </a>
+                    <a id="footer-instagram-btn" href="https://www.instagram.com/fresh_chicken_hassan/" target="_blank" class="w-full bg-gradient-to-r from-[#833ab4] via-[#fd1d1d] to-[#fcb045] hover:opacity-90 text-white py-3 px-4 rounded-xl font-bold text-sm flex items-center justify-center gap-2 shadow-md transition-all">
+                        <span class="material-symbols-outlined text-xl">photo_camera</span>
+                        <span>Follow on Instagram</span>
                     </a>
                 </div>
             </div>
@@ -348,7 +356,13 @@
 
             document.getElementById('contact-form')?.addEventListener('submit', (e) => {
                 e.preventDefault();
-                alert('Thank you! Your message has been received. We will call you back shortly.');
+                const name = document.getElementById('inquiry-name')?.value.trim() || '';
+                const phone = document.getElementById('inquiry-phone')?.value.trim() || '';
+                const subject = document.getElementById('inquiry-subject')?.value.trim() || 'General Inquiry';
+                const msg = document.getElementById('inquiry-message')?.value.trim() || '';
+                const waText = `📩 *New Inquiry - ${CONFIG.BUSINESS_NAME}*\n\n👤 *Name:* ${name}\n📞 *Phone:* ${phone}\n📌 *Subject:* ${subject}\n💬 *Message:* ${msg}`;
+                const waUrl = `https://wa.me/${CONFIG.WHATSAPP_NUMBER}?text=${encodeURIComponent(waText)}`;
+                window.open(waUrl, '_blank', 'noopener,noreferrer');
                 e.target.reset();
             });
         });

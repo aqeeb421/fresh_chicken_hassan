@@ -254,3 +254,21 @@ function initFloatingCartBar() {
     window.addEventListener('cartUpdated', renderBar);
     window.addEventListener('languageChanged', renderBar);
 }
+
+// 1-Tap Share with Friends (Web Share API with WhatsApp fallback)
+window.shareFreshChicken = async function () {
+    const url = window.location.origin + '/';
+    const title = (window.CONFIG?.BUSINESS_NAME || 'Fresh Chicken') + ' Hassan';
+    const text = 'Order 100% farm fresh, hygienic chicken cuts & Nati Koli in Hassan with 30-45 min delivery!';
+
+    if (navigator.share) {
+        try {
+            await navigator.share({ title, text, url });
+            return;
+        } catch (err) {
+            if (err && err.name === 'AbortError') return;
+        }
+    }
+    const waShareUrl = `https://wa.me/?text=${encodeURIComponent(`${text}\n${url}`)}`;
+    window.open(waShareUrl, '_blank', 'noopener,noreferrer');
+};

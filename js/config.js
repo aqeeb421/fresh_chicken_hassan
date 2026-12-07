@@ -20,6 +20,7 @@ const CONFIG = {
     UPI_ID: '8951460267-2@ybl',
     UPI_NAME: 'Fresh Chicken Hassan',
     INSTAGRAM_URL: 'https://www.instagram.com/fresh_chicken_hassan/',
+    INSTAGRAM_REEL_URL: 'https://www.instagram.com/p/DbxftkJvE1-/',
     INSTAGRAM_HANDLE: '@fresh_chicken_hassan',
     FACEBOOK_URL: 'https://facebook.com',
 
